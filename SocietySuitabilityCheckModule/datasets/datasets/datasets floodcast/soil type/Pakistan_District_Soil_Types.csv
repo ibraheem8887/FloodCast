@@ -1,0 +1,120 @@
+Province,District,Soil_Texture_ID
+Balochistan,Nasirabad District,4.0
+Balochistan,Sibi District,6.335409684362774
+Balochistan,Zhob District,9.0
+North-West Frontier,Bannu District,6.000000000000004
+North-West Frontier,D. I. Khan District,6.954227876403867
+North-West Frontier,Mardan District,6.999999999999993
+North-West Frontier,Peshawar District,6.9999999999999964
+Sindh,Hyderabad District,6.999999999999986
+Sindh,Larkana District,4.0
+Sindh,Mirpur Khas District,4.0
+Sindh,Sukkur District,9.000000000000023
+Balochistan,Barkhan District,6.999999999999991
+Balochistan,Bolan District,6.1966992458402785
+Balochistan,Dera Bugti District,8.999999999999996
+Balochistan,Jaffarabad District,4.0
+Balochistan,Jhal Magsi District,8.999999999999988
+Balochistan,Kalat District,7.000000000000004
+Balochistan,Khuzdar District,8.999999999999998
+Balochistan,Killa Saifullah District,8.999999999999968
+Balochistan,Kohlu District,6.000000000000001
+Balochistan,Lasbela District,9.000000000000043
+Balochistan,Loralai District,7.0
+Balochistan,Mastung District,6.999999999999997
+Balochistan,Musakhel District,6.225458733362097
+Balochistan,Pishin District,8.999999999999998
+Balochistan,Ziarat District,6.9999999999999964
+Federally Administered Tribal Areas,Bajaur Agency,7.000000000000005
+Federally Administered Tribal Areas,Khyber Agency,7.000000000000005
+Federally Administered Tribal Areas,Kurram Agency,7.000000000000004
+Federally Administered Tribal Areas,Mohmand Agency,7.000000000000003
+Federally Administered Tribal Areas,North Waziristan Agency,7.0
+Federally Administered Tribal Areas,Orakzai Agency,7.0
+Federally Administered Tribal Areas,South Waziristan Agency,7.000000000000007
+Federally Administered Tribal Areas,T.A.Adj.Lakki Marwat District,6.000000000000003
+Federally Administered Tribal Areas,Tribal Area Adj Bannu District,6.000000000000014
+Federally Administered Tribal Areas,Tribal Area Adj D.I.Khan Distt,5.999999999999993
+Federally Administered Tribal Areas,Tribal Area Adj Kohat District,6.999999999999997
+Federally Administered Tribal Areas,Tribal Area Adj Peshawar Distt,7.0
+Federally Administered Tribal Areas,Tribal Area Adj Tank Distt,5.999999999999998
+Islamabad,Islamabad District,6.999999999999998
+North-West Frontier,Abbottabad District,7.000000000000001
+North-West Frontier,Batagram District,6.999999999999998
+North-West Frontier,Buner District,7.000000000000002
+North-West Frontier,Charsadda District,7.000000000000001
+North-West Frontier,Chitral District,9.000000000000005
+North-West Frontier,Hangu District,4.0
+North-West Frontier,Haripur District,7.000000000000001
+North-West Frontier,Karak District,6.000000000000007
+North-West Frontier,Kohat District,7.000000000000008
+North-West Frontier,Kohistan District,6.999999999999978
+North-West Frontier,Lakki Marwat District,6.000000000000001
+North-West Frontier,Lower Dir District,7.000000000000001
+North-West Frontier,Malakand Protected Area,6.999999999999995
+North-West Frontier,Mansehra District,6.9999999999999964
+North-West Frontier,Nowshera District,6.999999999999994
+North-West Frontier,Shangla District,6.999999999999998
+North-West Frontier,Swabi District,7.000000000000002
+North-West Frontier,Swat District,9.000000000000005
+North-West Frontier,Tank District,6.000000000000001
+North-West Frontier,Upper Dir District,6.999999999999991
+Punjab,Attock District,4.0
+Punjab,Bahawalnagar District,7.000000000000015
+Punjab,Bahawalpur District,9.000000000000002
+Punjab,Bhakkar District,6.818067105262413
+Punjab,Chakwal District,4.0
+Punjab,Dera Ghazi Khan District,5.999999999999995
+Punjab,Faisalabad District,7.0
+Punjab,Gujranwala District,6.999999999999984
+Punjab,Gujrat District,7.000000000000007
+Punjab,Hafizabad District,7.00000000000001
+Punjab,Jhang District,7.000000000000004
+Punjab,Jhelum District,4.0
+Punjab,Kasur District,6.999999999999989
+Punjab,Khanewal District,7.000000000000003
+Punjab,Khushab District,4.0
+Punjab,Lahore District,7.000000000000005
+Punjab,Layyah District,7.000000000000004
+Punjab,Lodhran District,7.000000000000007
+Punjab,Mandi Bahauddin District,7.0
+Punjab,Mianwali District,4.0
+Punjab,Multan District,7.0000000000000036
+Punjab,Muzaffargarh District,7.000000000000009
+Punjab,Narowal District,7.0
+Punjab,Okara District,6.999999999999995
+Punjab,Pakpattan District,7.0
+Punjab,Rahim Yar Khan District,7.000000000000003
+Punjab,Rajanpur District,8.999999999999996
+Punjab,Rawalpindi District,6.999999999999995
+Punjab,Sahiwal District,6.999999999999986
+Punjab,Sargodha District,7.0000000000000036
+Punjab,Sheikhupura District,6.999999999999986
+Punjab,Sialkot District,7.000000000000005
+Punjab,Toba Tek Singh District,6.999999999999974
+Punjab,Vehari District,6.999999999999999
+Sindh,Badin District,4.0
+Sindh,Dadu District,9.00000000000001
+Sindh,Ghotki District,7.000000000000014
+Sindh,Jacobabad District,4.0
+Sindh,Khairpur District,9.000000000000004
+Sindh,Malir District,8.999999999999996
+Sindh,Naushahro Feroze District,7.000000000000001
+Sindh,Nawabshah District,6.999999999999997
+Sindh,Sanghar District,6.960423989905145
+Sindh,Shikarpur District,4.0
+Sindh,Tharparkar District,6.008356993609949
+Sindh,Thatta District,4.0
+Sindh,Umer Kot District,6.000000000000002
+Balochistan,Awaran District,9.000000000000005
+Balochistan,Chagai District,11.99999999999999
+Balochistan,Gwadar District,10.999999999999995
+Balochistan,Kech District,11.999999999999998
+Balochistan,Kharan District,12.000000000000018
+Balochistan,Killa Abdullah District,9.000000000000005
+Balochistan,Panjgur District,11.999999999999993
+Balochistan,Quetta District,8.999999999999995
+Sindh,Karachi Central District,5.999999999999999
+Sindh,Karachi East District,6.0
+Sindh,Karachi South District,6.0
+Sindh,Karachi West District,9.0

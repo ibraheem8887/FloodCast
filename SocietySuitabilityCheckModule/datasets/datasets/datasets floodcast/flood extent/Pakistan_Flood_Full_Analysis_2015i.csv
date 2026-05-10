@@ -1,0 +1,119 @@
+Province,District,Flood_Area_km2,Flood_Percent,Flood_Occurred,Year
+Balochistan,Nasirabad District,0.0,0.0,0,2015
+Balochistan,Sibi District,0.0086584541015625,1.0771438751665962E-4,0,2015
+Balochistan,Zhob District,4.0104850057674675,0.027421969567656482,1,2015
+North-West Frontier,Bannu District,0.0,0.0,0,2015
+North-West Frontier,D. I. Khan District,74.26822965859371,1.0193722095229676,1,2015
+North-West Frontier,Mardan District,0.0,0.0,0,2015
+North-West Frontier,Peshawar District,0.0,0.0,0,2015
+Sindh,Hyderabad District,9.850361898579195,0.17673405120890107,1,2015
+Sindh,Larkana District,131.58735211027758,1.7697238430225364,1,2015
+Sindh,Mirpur Khas District,0.0,0.0,0,2015
+Sindh,Sukkur District,30.49771197375535,0.5859667905830238,1,2015
+Balochistan,Barkhan District,0.0,0.0,0,2015
+Balochistan,Bolan District,0.0086385986328125,9.974881858798222E-5,0,2015
+Balochistan,Dera Bugti District,6.182089384191177E-4,5.945888516531841E-6,0,2015
+Balochistan,Jaffarabad District,3.2209574101562533,0.12668102843820445,1,2015
+Balochistan,Jhal Magsi District,0.9413689824218752,0.02428726871708785,1,2015
+Balochistan,Kalat District,0.0,0.0,0,2015
+Balochistan,Khuzdar District,0.0,0.0,0,2015
+Balochistan,Killa Saifullah District,0.0,0.0,0,2015
+Balochistan,Kohlu District,0.0,0.0,0,2015
+Balochistan,Lasbela District,0.962172571289063,0.0064332447782601086,1,2015
+Balochistan,Loralai District,0.138097396484375,0.0013846708762878695,1,2015
+Balochistan,Mastung District,0.034488845703125,6.200920865009438E-4,0,2015
+Balochistan,Musakhel District,0.0,0.0,0,2015
+Balochistan,Pishin District,0.0,0.0,0,2015
+Balochistan,Ziarat District,0.0086029443359375,5.953200033959496E-4,0,2015
+Federally Administered Tribal Areas,Bajaur Agency,0.0,0.0,0,2015
+Federally Administered Tribal Areas,Khyber Agency,0.0,0.0,0,2015
+Federally Administered Tribal Areas,Kurram Agency,0.0,0.0,0,2015
+Federally Administered Tribal Areas,Mohmand Agency,0.0082483076171875,3.9653790609383915E-4,0,2015
+Federally Administered Tribal Areas,North Waziristan Agency,0.0,0.0,0,2015
+Federally Administered Tribal Areas,Orakzai Agency,0.0,0.0,0,2015
+Federally Administered Tribal Areas,South Waziristan Agency,0.0,0.0,0,2015
+Federally Administered Tribal Areas,T.A.Adj.Lakki Marwat District,0.0,0.0,0,2015
+Federally Administered Tribal Areas,Tribal Area Adj Bannu District,0.0,0.0,0,2015
+Federally Administered Tribal Areas,Tribal Area Adj D.I.Khan Distt,0.0,0.0,0,2015
+Federally Administered Tribal Areas,Tribal Area Adj Kohat District,0.0,0.0,0,2015
+Federally Administered Tribal Areas,Tribal Area Adj Peshawar Distt,0.0,0.0,0,2015
+Federally Administered Tribal Areas,Tribal Area Adj Tank Distt,0.0,0.0,0,2015
+North-West Frontier,Abbottabad District,0.0,0.0,0,2015
+North-West Frontier,Batagram District,0.01919965275543811,0.0014260066813549575,0,2015
+North-West Frontier,Buner District,0.0,0.0,0,2015
+North-West Frontier,Charsadda District,0.09909066894531249,0.010131558024488794,0,2015
+North-West Frontier,Chitral District,0.29063282421875003,0.001983169699441691,1,2015
+North-West Frontier,Hangu District,0.0,0.0,0,2015
+North-West Frontier,Haripur District,42.48347953822008,2.209301147541892,1,2015
+North-West Frontier,Karak District,0.0,0.0,0,2015
+North-West Frontier,Kohat District,0.3721394766735601,0.01246592533055398,1,2015
+North-West Frontier,Kohistan District,1.0198185353170957,0.013578755949536716,1,2015
+North-West Frontier,Lakki Marwat District,2.1480876162109372,0.06695128538391765,1,2015
+North-West Frontier,Lower Dir District,0.0,0.0,0,2015
+North-West Frontier,Malakand Protected Area,0.0,0.0,0,2015
+North-West Frontier,Mansehra District,6.289763146601176,0.13600278325657716,1,2015
+North-West Frontier,Nowshera District,0.9273774939568018,0.053618172272326466,1,2015
+North-West Frontier,Shangla District,1.1241127936102178,0.08131628341831906,1,2015
+North-West Frontier,Swabi District,18.58830066804919,1.2563378657505198,1,2015
+North-West Frontier,Swat District,0.56010632421875,0.010432128386844076,1,2015
+North-West Frontier,Tank District,4.7176901103745426,0.2831394109346379,1,2015
+North-West Frontier,Upper Dir District,0.0648720703125,0.0017416185479268713,0,2015
+Punjab,Attock District,12.867640044492974,0.1890096834467933,1,2015
+Punjab,Bahawalnagar District,0.578491993148744,0.006736475014451194,1,2015
+Punjab,Bahawalpur District,0.8529809609374999,0.0035540028680509568,1,2015
+Punjab,Bhakkar District,32.783122142015024,0.3814194756891666,1,2015
+Punjab,Chakwal District,0.3426532744140627,0.0051803563583611946,1,2015
+Punjab,Dera Ghazi Khan District,54.880982642080234,0.46487350737875976,1,2015
+Punjab,Faisalabad District,0.5987797246093749,0.01005897538653737,1,2015
+Punjab,Gujranwala District,1.279251043926164,0.035318902482228624,1,2015
+Punjab,Gujrat District,2.0947378902688425,0.06610442999048774,1,2015
+Punjab,Hafizabad District,1.2994842167968752,0.05701983155183273,1,2015
+Punjab,Jhang District,5.156077796874999,0.05757747350425345,1,2015
+Punjab,Jhelum District,13.132483754622404,0.3629686857295548,1,2015
+Punjab,Kasur District,0.10649508415670955,0.0026678316526314583,1,2015
+Punjab,Khanewal District,0.3945627841796874,0.009048712345792907,1,2015
+Punjab,Khushab District,11.86182920800781,0.17961635513508245,1,2015
+Punjab,Lahore District,3.1150758346430756,0.18011723214983336,1,2015
+Punjab,Layyah District,146.2940055179306,2.302299371276543,1,2015
+Punjab,Lodhran District,0.0,0.0,0,2015
+Punjab,Mandi Bahauddin District,0.254753683961397,0.009238343604064787,1,2015
+Punjab,Mianwali District,70.5876465981771,1.1775095009530299,1,2015
+Punjab,Multan District,3.711826393098958,0.10162884881421709,1,2015
+Punjab,Muzaffargarh District,64.80730521585859,0.842013786905637,1,2015
+Punjab,Narowal District,0.0,0.0,0,2015
+Punjab,Okara District,0.3620316397480084,0.008150192188405342,1,2015
+Punjab,Pakpattan District,0.0172550888671875,5.976431574251756E-4,0,2015
+Punjab,Rahim Yar Khan District,38.120172962319955,0.297940048663302,1,2015
+Punjab,Rajanpur District,49.742395722729,0.4027353696718137,1,2015
+Punjab,Rawalpindi District,11.499177374590227,0.22000227359358884,1,2015
+Punjab,Sahiwal District,0.0,0.0,0,2015
+Punjab,Sargodha District,0.8257270712890626,0.01429718759382262,1,2015
+Punjab,Sheikhupura District,2.939570553354779,0.050447329661774745,1,2015
+Punjab,Sialkot District,1.6259440941559455,0.05300086793659723,1,2015
+Punjab,Toba Tek Singh District,0.24867025585937502,0.008062013951405963,1,2015
+Punjab,Vehari District,0.8292788440333946,0.018413040561613338,1,2015
+Sindh,Badin District,21.981947342355866,0.332878622184341,1,2015
+Sindh,Dadu District,61.50361601300954,0.32510795583762236,1,2015
+Sindh,Ghotki District,8.507234421132042,0.13266917237542447,1,2015
+Sindh,Jacobabad District,105.17274385303294,1.9176318121752463,1,2015
+Sindh,Khairpur District,9.227067520109525,0.05794673698278948,1,2015
+Sindh,Malir District,0.0,0.0,0,2015
+Sindh,Naushahro Feroze District,14.674548604741089,0.48212572492007433,1,2015
+Sindh,Nawabshah District,15.889525927416479,0.3527879573638647,1,2015
+Sindh,Sanghar District,1.5499021835937499,0.01439463068277209,1,2015
+Sindh,Shikarpur District,17.07851749345128,0.6647347104249333,1,2015
+Sindh,Tharparkar District,122.90735718334123,0.6263856517783539,1,2015
+Sindh,Thatta District,106.23397502928219,0.9776577743376098,1,2015
+Sindh,Umer Kot District,0.035957087890624996,6.535548992224321E-4,0,2015
+Balochistan,Awaran District,16.426261771066972,0.06564150070370733,1,2015
+Balochistan,Chagai District,48.46745300781247,0.09739172143862711,1,2015
+Balochistan,Gwadar District,47.514998188476625,0.38698182256593106,1,2015
+Balochistan,Kech District,0.3613007350719974,0.0014901380018464887,1,2015
+Balochistan,Kharan District,0.0,0.0,0,2015
+Balochistan,Killa Abdullah District,0.0,0.0,0,2015
+Balochistan,Panjgur District,18.316596127929763,0.10655953463527106,1,2015
+Balochistan,Quetta District,0.0,0.0,0,2015
+Sindh,Karachi Central District,0.0,0.0,0,2015
+Sindh,Karachi East District,0.0,0.0,0,2015
+Sindh,Karachi South District,0.0,0.0,0,2015
+Sindh,Karachi West District,0.0,0.0,0,2015

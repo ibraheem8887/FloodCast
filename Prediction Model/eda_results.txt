@@ -1,0 +1,36 @@
+--- dam levels daily/dam_level_daily_clean.csv ---
+Columns: ['date', 'tarbela_water_level_ft', 'tarbela_inflow_cusecs', 'tarbela_outflow_cusecs', 'nowshera_kabul_inflow_cusecs', 'mangla_water_level_ft', 'mangla_inflow_cusecs', 'mangla_outflow_cusecs', 'marala_chenab_inflow_cusecs', 'total_inflows_current_year_cusecs', 'total_inflows_last_year_cusecs']
+[{'date': '2017-01-01', 'tarbela_water_level_ft': 1450.35, 'tarbela_inflow_cusecs': 42484.9, 'tarbela_outflow_cusecs': 36112.2, 'nowshera_kabul_inflow_cusecs': 10492, 'mangla_water_level_ft': 1142.6375, 'mangla_inflow_cusecs': 7941.5, 'mangla_outflow_cusecs': 6750.5, 'marala_chenab_inflow_cusecs': 89041.6, 'total_inflows_current_year_cusecs': 42484.9, 'total_inflows_last_year_cusecs': 51709334.4}, {'date': '2017-01-02', 'tarbela_water_level_ft': 1450.7475, 'tarbela_inflow_cusecs': 40529.5, 'tarbela_outflow_cusecs': 34450.0, 'nowshera_kabul_inflow_cusecs': 11078, 'mangla_water_level_ft': 1142.825, 'mangla_inflow_cusecs': 7771.0, 'mangla_outflow_cusecs': 6605.5, 'marala_chenab_inflow_cusecs': 89162.8, 'total_inflows_current_year_cusecs': 83014.4, 'total_inflows_last_year_cusecs': 51709334.4}]
+
+--- flood extent/flood_daily_fixed.csv ---
+Columns: ['province', 'district', 'date', 'year', 'month', 'day', 'flood_area_km2', 'flood_occurred', 'is_monsoon_season', 'sample_weight']
+[{'province': 'Khyber Pakhtunkhwa', 'district': 'Abbottabad District', 'date': '2017-01-01', 'year': 2017, 'month': 1, 'day': 1, 'flood_area_km2': 0.0, 'flood_occurred': 0, 'is_monsoon_season': 0, 'sample_weight': 1.0}, {'province': 'Khyber Pakhtunkhwa', 'district': 'Abbottabad District', 'date': '2017-01-02', 'year': 2017, 'month': 1, 'day': 2, 'flood_area_km2': 0.0, 'flood_occurred': 0, 'is_monsoon_season': 0, 'sample_weight': 1.0}]
+
+--- NDVI daily/ndvi_daily_clean.csv ---
+Columns: ['date', 'year', 'month', 'province', 'district', 'ndvi_value']
+[{'date': '2017-01-01', 'year': 2017, 'month': 1, 'province': 'Balochistan', 'district': 'Nasirabad District', 'ndvi_value': 0.336944}, {'date': '2017-01-02', 'year': 2017, 'month': 1, 'province': 'Balochistan', 'district': 'Nasirabad District', 'ndvi_value': 0.336944}]
+
+--- Rainfall daily/rainfall_daily_clean.csv ---
+Columns: ['date', 'year', 'month', 'day', 'province', 'district', 'rainfall_mm', 'lat', 'lon', 'rainfall_mm_log1p', 'rainfall_3day_rolling_mm', 'rainfall_7day_rolling_mm']
+[{'date': '2017-01-01', 'year': 2017, 'month': 1, 'day': 1, 'province': 'Khyber Pakhtunkhwa', 'district': 'Abbottabad District', 'rainfall_mm': 0.0, 'lat': 34.10518709804742, 'lon': 73.26414090533638, 'rainfall_mm_log1p': 0.0, 'rainfall_3day_rolling_mm': 0.0, 'rainfall_7day_rolling_mm': 0.0}, {'date': '2017-01-02', 'year': 2017, 'month': 1, 'day': 2, 'province': 'Khyber Pakhtunkhwa', 'district': 'Abbottabad District', 'rainfall_mm': 0.0, 'lat': 34.10518709804742, 'lon': 73.26414090533638, 'rainfall_mm_log1p': 0.0, 'rainfall_3day_rolling_mm': 0.0, 'rainfall_7day_rolling_mm': 0.0}]
+
+--- Rivers stations daily/river_stations_daily_fixed.csv ---
+Columns: ['date', 'year', 'month', 'day', 'river_total_inflow_cusecs', 'river_total_outflow_cusecs', 'river_max_inflow_cusecs', 'river_max_outflow_cusecs', 'river_stations_count']
+[{'date': '2017-01-01', 'year': 2017, 'month': 1, 'day': 1, 'river_total_inflow_cusecs': 1065102.0, 'river_total_outflow_cusecs': 905336.0, 'river_max_inflow_cusecs': 114437.0, 'river_max_outflow_cusecs': 97271.0, 'river_stations_count': 25}, {'date': '2017-01-02', 'year': 2017, 'month': 1, 'day': 2, 'river_total_inflow_cusecs': 1038906.0, 'river_total_outflow_cusecs': 883068.0, 'river_max_inflow_cusecs': 115546.0, 'river_max_outflow_cusecs': 98214.0, 'river_stations_count': 25}]
+
+--- snow Cover land daily/snow_cover_daily_fixed.csv ---
+Columns: ['province', 'district', 'date', 'year', 'month', 'snow_cover_pct', 'snow_present']
+[{'province': 'Khyber Pakhtunkhwa', 'district': 'Abbottabad District', 'date': '2017-01-01', 'year': 2017, 'month': 1, 'snow_cover_pct': 0.676672, 'snow_present': 1}, {'province': 'Khyber Pakhtunkhwa', 'district': 'Abbottabad District', 'date': '2017-01-02', 'year': 2017, 'month': 1, 'snow_cover_pct': 1.613404, 'snow_present': 1}]
+
+--- soil type/soil_types_clean.csv ---
+Columns: ['province', 'district', 'soil_texture_id_raw', 'soil_texture_id', 'is_mixed_soil_type', 'soil_texture_name']
+[{'province': 'Balochistan', 'district': 'Nasirabad District', 'soil_texture_id_raw': 4, 'soil_texture_id': 4.0, 'is_mixed_soil_type': 0, 'soil_texture_name': 'Clay Loam'}, {'province': 'Balochistan', 'district': 'Sibi District', 'soil_texture_id_raw': 6, 'soil_texture_id': 6.335409684362774, 'is_mixed_soil_type': 1, 'soil_texture_name': 'Sandy Clay Loam'}]
+
+--- topology + soil oc/topography_landcover_clean.csv ---
+Columns: ['province', 'district', 'landcover_max', 'landcover_mean', 'landcover_min', 'lat', 'lon', 'district_area_deg2', 'district_perimeter_deg', 'soil_oc_max', 'soil_oc_mean', 'soil_oc_min', 'elevation_max_m', 'elevation_mean_m', 'elevation_min_m', 'slope_max_deg', 'slope_mean_deg', 'slope_min_deg', 'has_below_sea_level_area', 'elevation_min_m_clipped']
+[{'province': 'Balochistan', 'district': 'Nasirabad District', 'landcover_max': 16, 'landcover_mean': 13.22784677, 'landcover_min': 7, 'lat': 28.59209806, 'lon': 68.10695468, 'district_area_deg2': 0.297412892, 'district_perimeter_deg': 2.841529341, 'soil_oc_max': 5, 'soil_oc_mean': 0.808202635, 'soil_oc_min': 0, 'elevation_max_m': 176, 'elevation_mean_m': 75.25988569, 'elevation_min_m': 29, 'slope_max_deg': 40.0178833, 'slope_mean_deg': 2.559164563, 'slope_min_deg': 0, 'has_below_sea_level_area': 0, 'elevation_min_m_clipped': 29}, {'province': 'Balochistan', 'district': 'Sibi District', 'landcover_max': 16, 'landcover_mean': 10.20584381, 'landcover_min': 7, 'lat': 29.90302432, 'lon': 67.9139156, 'district_area_deg2': 0.74997499, 'district_perimeter_deg': 4.55429274, 'soil_oc_max': 8, 'soil_oc_mean': 1.093742972, 'soil_oc_min': 0, 'elevation_max_m': 3558, 'elevation_mean_m': 907.3675348, 'elevation_min_m': 97, 'slope_max_deg': 81.09624481, 'slope_mean_deg': 13.31658466, 'slope_min_deg': 0, 'has_below_sea_level_area': 0, 'elevation_min_m_clipped': 97}]
+
+--- temp daily/Daily_MaxTemp_of_Pakistan_2017_2025.xlsx ---
+Columns: ['Province', 'District', 'Date', 'Temp_C', 'Year']
+[{'Province': 'Balochistan', 'District': 'Awaran District', 'Date': '2017-01-01', 'Temp_C': 26.06767902628074, 'Year': 2017}, {'Province': 'Balochistan', 'District': 'Awaran District', 'Date': '2017-01-02', 'Temp_C': 24.5478586666712, 'Year': 2017}]
+

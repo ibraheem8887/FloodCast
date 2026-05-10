@@ -1,0 +1,119 @@
+Province,District,Flood_Area_km2,Flood_Percent,Flood_Occurred,Year
+Balochistan,Nasirabad District,106.29501624941045,3.292048896915204,1,2021
+Balochistan,Sibi District,1.6253434678959855,0.020219876908168406,1,2021
+Balochistan,Zhob District,0.0,0.0,0,2021
+North-West Frontier,Bannu District,0.0,0.0,0,2021
+North-West Frontier,D. I. Khan District,24.815258522093295,0.3406030415136312,1,2021
+North-West Frontier,Mardan District,0.0,0.0,0,2021
+North-West Frontier,Peshawar District,0.0,0.0,0,2021
+Sindh,Hyderabad District,35.88638453890937,0.6438693510049349,1,2021
+Sindh,Larkana District,263.67076174286217,3.5461191845641835,1,2021
+Sindh,Mirpur Khas District,4.4317025432444845,0.14891868779500184,1,2021
+Sindh,Sukkur District,57.38231924163987,1.10251331218451,1,2021
+Balochistan,Barkhan District,0.2423995029296876,0.006728767803068838,1,2021
+Balochistan,Bolan District,55.46296266392466,0.640423897008242,1,2021
+Balochistan,Dera Bugti District,0.0437636572265625,4.209156658431239E-4,0,2021
+Balochistan,Jaffarabad District,256.5249362419268,10.089187345571156,1,2021
+Balochistan,Jhal Magsi District,155.30388226709954,4.0068317438333,1,2021
+Balochistan,Kalat District,0.0,0.0,0,2021
+Balochistan,Khuzdar District,1.576196610351563,0.005109401076419177,1,2021
+Balochistan,Killa Saifullah District,0.0,0.0,0,2021
+Balochistan,Kohlu District,0.0,0.0,0,2021
+Balochistan,Lasbela District,0.6005904472656247,0.0040156469577677335,1,2021
+Balochistan,Loralai District,0.0,0.0,0,2021
+Balochistan,Mastung District,0.0,0.0,0,2021
+Balochistan,Musakhel District,0.0,0.0,0,2021
+Balochistan,Pishin District,0.0,0.0,0,2021
+Balochistan,Ziarat District,0.0,0.0,0,2021
+Federally Administered Tribal Areas,Bajaur Agency,0.0,0.0,0,2021
+Federally Administered Tribal Areas,Khyber Agency,0.0,0.0,0,2021
+Federally Administered Tribal Areas,Kurram Agency,0.0,0.0,0,2021
+Federally Administered Tribal Areas,Mohmand Agency,0.0,0.0,0,2021
+Federally Administered Tribal Areas,North Waziristan Agency,0.0,0.0,0,2021
+Federally Administered Tribal Areas,Orakzai Agency,0.0,0.0,0,2021
+Federally Administered Tribal Areas,South Waziristan Agency,0.0,0.0,0,2021
+Federally Administered Tribal Areas,T.A.Adj.Lakki Marwat District,0.0,0.0,0,2021
+Federally Administered Tribal Areas,Tribal Area Adj Bannu District,0.0,0.0,0,2021
+Federally Administered Tribal Areas,Tribal Area Adj D.I.Khan Distt,0.0,0.0,0,2021
+Federally Administered Tribal Areas,Tribal Area Adj Kohat District,0.0,0.0,0,2021
+Federally Administered Tribal Areas,Tribal Area Adj Peshawar Distt,0.0,0.0,0,2021
+Federally Administered Tribal Areas,Tribal Area Adj Tank Distt,0.0,0.0,0,2021
+North-West Frontier,Abbottabad District,0.0,0.0,0,2021
+North-West Frontier,Batagram District,0.032738409667968746,0.0024315643370287545,0,2021
+North-West Frontier,Buner District,0.0,0.0,0,2021
+North-West Frontier,Charsadda District,0.04953891796875,0.005065122954692939,0,2021
+North-West Frontier,Chitral District,0.185264671875,0.0012641768342139103,1,2021
+North-West Frontier,Hangu District,0.0,0.0,0,2021
+North-West Frontier,Haripur District,23.706470259401947,1.2328258541333874,1,2021
+North-West Frontier,Karak District,0.0,0.0,0,2021
+North-West Frontier,Kohat District,0.27212371983762257,0.009115598276460437,1,2021
+North-West Frontier,Kohistan District,0.9695884499176622,0.012909948659471903,1,2021
+North-West Frontier,Lakki Marwat District,0.025181419921875003,7.848508686696736E-4,0,2021
+North-West Frontier,Lower Dir District,0.0,0.0,0,2021
+North-West Frontier,Malakand Protected Area,0.0,0.0,0,2021
+North-West Frontier,Mansehra District,0.5302623037377451,0.011465797277811336,1,2021
+North-West Frontier,Nowshera District,0.051763389690563724,0.0029928032154266375,0,2021
+North-West Frontier,Shangla District,0.04060203531709559,0.002937077693602307,0,2021
+North-West Frontier,Swabi District,13.814762168956797,0.9337060514106524,1,2021
+North-West Frontier,Swat District,0.4214682333984375,0.007849957287880373,1,2021
+North-West Frontier,Tank District,2.382800606449142,0.14300743463439267,1,2021
+North-West Frontier,Upper Dir District,0.21904220507812502,0.005880619584131822,1,2021
+Punjab,Attock District,8.327724561565573,0.12232395200448863,1,2021
+Punjab,Bahawalnagar District,0.2750205872012868,0.003202584194911751,1,2021
+Punjab,Bahawalpur District,2.9480867187882946,0.012283402717829534,1,2021
+Punjab,Bhakkar District,0.0,0.0,0,2021
+Punjab,Chakwal District,0.0,0.0,0,2021
+Punjab,Dera Ghazi Khan District,17.06777157418428,0.14457384785867228,1,2021
+Punjab,Faisalabad District,0.5465706842945773,0.009181909196923334,1,2021
+Punjab,Gujranwala District,0.7300237743144915,0.020155260859189252,1,2021
+Punjab,Gujrat District,0.32791948535156235,0.010348278303762894,1,2021
+Punjab,Hafizabad District,0.09280997070312501,0.004072391820861894,0,2021
+Punjab,Jhang District,4.238613626953126,0.04733223070229361,1,2021
+Punjab,Jhelum District,0.06714733691406252,0.0018558850774407578,0,2021
+Punjab,Kasur District,0.0085510498046875,2.1421421949020624E-4,0,2021
+Punjab,Khanewal District,1.0248463656556375,0.023503331619907437,1,2021
+Punjab,Khushab District,1.737629727539061,0.02631185399501725,1,2021
+Punjab,Lahore District,0.35751851464843754,0.02067212765244754,1,2021
+Punjab,Layyah District,3.0407613732421876,0.04785392930511726,1,2021
+Punjab,Lodhran District,0.0433375966796875,0.0016229582016696956,0,2021
+Punjab,Mandi Bahauddin District,0.05053063183593749,0.0018324341072203023,0,2021
+Punjab,Mianwali District,4.984208034179687,0.0831441845395731,1,2021
+Punjab,Multan District,3.912605805568321,0.10712613731693191,1,2021
+Punjab,Muzaffargarh District,45.47108554644609,0.5907864986539234,1,2021
+Punjab,Narowal District,0.17724139746093748,0.007445709540542545,1,2021
+Punjab,Okara District,0.017205734375,3.8734195164961054E-4,0,2021
+Punjab,Pakpattan District,0.017211607421875,5.961371444184626E-4,0,2021
+Punjab,Rahim Yar Khan District,37.6480299517693,0.2942498683569706,1,2021
+Punjab,Rajanpur District,78.95339961823659,0.639239950551229,1,2021
+Punjab,Rawalpindi District,0.4767490846277572,0.009121163987220128,1,2021
+Punjab,Sahiwal District,0.03478596702665441,0.001076360844160699,0,2021
+Punjab,Sargodha District,0.0843056953125,0.001459724869173525,0,2021
+Punjab,Sheikhupura District,2.2105800491115195,0.037936786498967166,1,2021
+Punjab,Sialkot District,0.42178852343749995,0.013749032274992343,1,2021
+Punjab,Toba Tek Singh District,0.347772725088082,0.011274965523677785,1,2021
+Punjab,Vehari District,0.0,0.0,0,2021
+Sindh,Badin District,16.360430998150278,0.24775046742617574,1,2021
+Sindh,Dadu District,452.340300050992,2.3910696610333946,1,2021
+Sindh,Ghotki District,18.67037833963311,0.2911620298251484,1,2021
+Sindh,Jacobabad District,172.50267824136046,3.1452695000837334,1,2021
+Sindh,Khairpur District,32.96219610500926,0.20700528135394283,1,2021
+Sindh,Malir District,0.0,0.0,0,2021
+Sindh,Naushahro Feroze District,82.54504876143174,2.7119806233638024,1,2021
+Sindh,Nawabshah District,91.91319265598216,2.040707044377348,1,2021
+Sindh,Sanghar District,2.320413924804689,0.021550715801481938,1,2021
+Sindh,Shikarpur District,43.91076198476546,1.7091066401796113,1,2021
+Sindh,Tharparkar District,5.5484680244140625,0.028277239373551692,1,2021
+Sindh,Thatta District,16.152299663235297,0.1486475615248325,1,2021
+Sindh,Umer Kot District,8.292341797851561,0.15072134385570893,1,2021
+Balochistan,Awaran District,0.276265662109375,0.001103993891398017,1,2021
+Balochistan,Chagai District,4.8819013310546815,0.009809815557015168,1,2021
+Balochistan,Gwadar District,2.4211622714843672,0.01971894821147481,1,2021
+Balochistan,Kech District,0.10742889160156248,4.4307652415884234E-4,1,2021
+Balochistan,Kharan District,0.0,0.0,0,2021
+Balochistan,Killa Abdullah District,0.0,0.0,0,2021
+Balochistan,Panjgur District,0.0,0.0,0,2021
+Balochistan,Quetta District,0.0,0.0,0,2021
+Sindh,Karachi Central District,0.0,0.0,0,2021
+Sindh,Karachi East District,0.0,0.0,0,2021
+Sindh,Karachi South District,0.0,0.0,0,2021
+Sindh,Karachi West District,0.09029662890625,0.00964708848367903,0,2021

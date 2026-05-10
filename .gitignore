@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.env
+.env.local
+dist/
+build/
+.next/
+coverage/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Do not push PDFs in sustainability folder
+sustainability/**/*.pdf
+sustainability/*.pdf
+SocietySuitabilityCheckModule/**/*.pdf
+SocietySuitabilityCheckModule/*.pdf
+
+# Large datasets
+Prediction Model/master_flood_data.csv

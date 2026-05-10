@@ -1,0 +1,9 @@
+.\dam levels daily\dam_level_daily_clean.csv
+.\flood extent\flood_daily_fixed.csv
+.\NDVI daily\ndvi_daily_clean.csv
+.\Rainfall daily\rainfall_daily_clean.csv
+.\Rivers stations daily\river_stations_daily_fixed.csv
+.\snow Cover land daily\snow_cover_daily_fixed.csv
+.\soil type\Soil Texture and Flood Risk - Soil Texture and Flood Risk.pdf
+.\soil type\soil_types_clean.csv
+.\topology + soil oc\topography_landcover_clean.csv

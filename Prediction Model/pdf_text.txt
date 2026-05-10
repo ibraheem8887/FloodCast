@@ -1,0 +1,13 @@
+ID Soil Texture Class Particle Composition Flood Risk / Drainage
+1Clay High Clay Very High Risk: Water sits on top for weeks.
+2Silty Clay Silt + Clay High Risk: Very slow drainage; common in deltas.
+3Sandy Clay Sand + Clay High Risk: Clay binds the sand, stopping water.
+4Clay Loam Mix (Clay heavy) Medium-High Risk: Common in agricultural plains.
+5Silty Clay Loam Silt + Clay Loam Medium-High Risk: Heavy, retains moisture.
+6Sandy Clay Loam Sand + Clay Loam Medium Risk: Moderate drainage.
+7Loam Equal Mix Medium Risk: The "Standard" soil; average drainage.
+8Silt Loam High Silt Medium Risk: Can become waterlogged easily.
+9Silt Pure Silt Medium Risk: Often found near active river banks.
+10Sandy Loam High Sand Low Risk: Good drainage; water sinks quickly.
+11Loamy Sand Mostly Sand Very Low Risk: Very fast infiltration.
+12Sand Pure Sand Negligible Risk: Water disappears almost instantly.

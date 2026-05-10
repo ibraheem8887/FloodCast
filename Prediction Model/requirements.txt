@@ -1,0 +1,11 @@
+flask
+flask-cors
+pandas
+numpy
+joblib
+requests
+scikit-learn
+xgboost
+scipy
+thefuzz
+python-Levenshtein

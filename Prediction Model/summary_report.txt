@@ -1,0 +1,3 @@
+Total rows aligned for FATA-KPK transition: 213642
+Final Output DataFrame shape: (387748, 53)
+Remaining Missing Values: 0

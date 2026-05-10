@@ -1,0 +1,120 @@
+province,district,soil_texture_id_raw,soil_texture_id,is_mixed_soil_type,soil_texture_name
+Balochistan,Nasirabad District,4,4.0,0,Clay Loam
+Balochistan,Sibi District,6,6.335409684362774,1,Sandy Clay Loam
+Balochistan,Zhob District,9,9.0,0,Sandy Loam
+Khyber Pakhtunkhwa,Bannu District,6,6.000000000000004,0,Sandy Clay Loam
+Khyber Pakhtunkhwa,D. I. Khan District,7,6.954227876403867,0,Loam
+Khyber Pakhtunkhwa,Mardan District,7,6.999999999999993,0,Loam
+Khyber Pakhtunkhwa,Peshawar District,7,6.9999999999999964,0,Loam
+Sindh,Hyderabad District,7,6.999999999999986,0,Loam
+Sindh,Larkana District,4,4.0,0,Clay Loam
+Sindh,Mirpur Khas District,4,4.0,0,Clay Loam
+Sindh,Sukkur District,9,9.000000000000023,0,Sandy Loam
+Balochistan,Barkhan District,7,6.999999999999991,0,Loam
+Balochistan,Bolan District,6,6.196699245840279,1,Sandy Clay Loam
+Balochistan,Dera Bugti District,9,8.999999999999996,0,Sandy Loam
+Balochistan,Jaffarabad District,4,4.0,0,Clay Loam
+Balochistan,Jhal Magsi District,9,8.999999999999988,0,Sandy Loam
+Balochistan,Kalat District,7,7.000000000000004,0,Loam
+Balochistan,Khuzdar District,9,8.999999999999998,0,Sandy Loam
+Balochistan,Killa Saifullah District,9,8.999999999999968,0,Sandy Loam
+Balochistan,Kohlu District,6,6.000000000000001,0,Sandy Clay Loam
+Balochistan,Lasbela District,9,9.000000000000043,0,Sandy Loam
+Balochistan,Loralai District,7,7.0,0,Loam
+Balochistan,Mastung District,7,6.999999999999997,0,Loam
+Balochistan,Musakhel District,6,6.225458733362097,1,Sandy Clay Loam
+Balochistan,Pishin District,9,8.999999999999998,0,Sandy Loam
+Balochistan,Ziarat District,7,6.9999999999999964,0,Loam
+FATA,Bajaur Agency,7,7.000000000000005,0,Loam
+FATA,Khyber Agency,7,7.000000000000005,0,Loam
+FATA,Kurram Agency,7,7.000000000000004,0,Loam
+FATA,Mohmand Agency,7,7.000000000000003,0,Loam
+FATA,North Waziristan Agency,7,7.0,0,Loam
+FATA,Orakzai Agency,7,7.0,0,Loam
+FATA,South Waziristan Agency,7,7.000000000000007,0,Loam
+FATA,T.A.Adj.Lakki Marwat District,6,6.000000000000003,0,Sandy Clay Loam
+FATA,Tribal Area Adj Bannu District,6,6.000000000000014,0,Sandy Clay Loam
+FATA,Tribal Area Adj D.I.Khan Distt,6,5.999999999999993,0,Sandy Clay Loam
+FATA,Tribal Area Adj Kohat District,7,6.999999999999997,0,Loam
+FATA,Tribal Area Adj Peshawar Distt,7,7.0,0,Loam
+FATA,Tribal Area Adj Tank Distt,6,5.999999999999998,0,Sandy Clay Loam
+Islamabad,Islamabad District,7,6.999999999999998,0,Loam
+Khyber Pakhtunkhwa,Abbottabad District,7,7.000000000000001,0,Loam
+Khyber Pakhtunkhwa,Batagram District,7,6.999999999999998,0,Loam
+Khyber Pakhtunkhwa,Buner District,7,7.000000000000002,0,Loam
+Khyber Pakhtunkhwa,Charsadda District,7,7.000000000000001,0,Loam
+Khyber Pakhtunkhwa,Chitral District,9,9.000000000000005,0,Sandy Loam
+Khyber Pakhtunkhwa,Hangu District,4,4.0,0,Clay Loam
+Khyber Pakhtunkhwa,Haripur District,7,7.000000000000001,0,Loam
+Khyber Pakhtunkhwa,Karak District,6,6.000000000000007,0,Sandy Clay Loam
+Khyber Pakhtunkhwa,Kohat District,7,7.000000000000008,0,Loam
+Khyber Pakhtunkhwa,Kohistan District,7,6.999999999999978,0,Loam
+Khyber Pakhtunkhwa,Lakki Marwat District,6,6.000000000000001,0,Sandy Clay Loam
+Khyber Pakhtunkhwa,Lower Dir District,7,7.000000000000001,0,Loam
+Khyber Pakhtunkhwa,Malakand Protected Area,7,6.999999999999995,0,Loam
+Khyber Pakhtunkhwa,Mansehra District,7,6.9999999999999964,0,Loam
+Khyber Pakhtunkhwa,Nowshera District,7,6.999999999999994,0,Loam
+Khyber Pakhtunkhwa,Shangla District,7,6.999999999999998,0,Loam
+Khyber Pakhtunkhwa,Swabi District,7,7.000000000000002,0,Loam
+Khyber Pakhtunkhwa,Swat District,9,9.000000000000005,0,Sandy Loam
+Khyber Pakhtunkhwa,Tank District,6,6.000000000000001,0,Sandy Clay Loam
+Khyber Pakhtunkhwa,Upper Dir District,7,6.999999999999991,0,Loam
+Punjab,Attock District,4,4.0,0,Clay Loam
+Punjab,Bahawalnagar District,7,7.000000000000015,0,Loam
+Punjab,Bahawalpur District,9,9.000000000000002,0,Sandy Loam
+Punjab,Bhakkar District,7,6.818067105262413,1,Loam
+Punjab,Chakwal District,4,4.0,0,Clay Loam
+Punjab,Dera Ghazi Khan District,6,5.999999999999995,0,Sandy Clay Loam
+Punjab,Faisalabad District,7,7.0,0,Loam
+Punjab,Gujranwala District,7,6.999999999999984,0,Loam
+Punjab,Gujrat District,7,7.000000000000007,0,Loam
+Punjab,Hafizabad District,7,7.00000000000001,0,Loam
+Punjab,Jhang District,7,7.000000000000004,0,Loam
+Punjab,Jhelum District,4,4.0,0,Clay Loam
+Punjab,Kasur District,7,6.999999999999989,0,Loam
+Punjab,Khanewal District,7,7.000000000000003,0,Loam
+Punjab,Khushab District,4,4.0,0,Clay Loam
+Punjab,Lahore District,7,7.000000000000005,0,Loam
+Punjab,Layyah District,7,7.000000000000004,0,Loam
+Punjab,Lodhran District,7,7.000000000000007,0,Loam
+Punjab,Mandi Bahauddin District,7,7.0,0,Loam
+Punjab,Mianwali District,4,4.0,0,Clay Loam
+Punjab,Multan District,7,7.000000000000004,0,Loam
+Punjab,Muzaffargarh District,7,7.000000000000009,0,Loam
+Punjab,Narowal District,7,7.0,0,Loam
+Punjab,Okara District,7,6.999999999999995,0,Loam
+Punjab,Pakpattan District,7,7.0,0,Loam
+Punjab,Rahim Yar Khan District,7,7.000000000000003,0,Loam
+Punjab,Rajanpur District,9,8.999999999999996,0,Sandy Loam
+Punjab,Rawalpindi District,7,6.999999999999995,0,Loam
+Punjab,Sahiwal District,7,6.999999999999986,0,Loam
+Punjab,Sargodha District,7,7.000000000000004,0,Loam
+Punjab,Sheikhupura District,7,6.999999999999986,0,Loam
+Punjab,Sialkot District,7,7.000000000000005,0,Loam
+Punjab,Toba Tek Singh District,7,6.999999999999974,0,Loam
+Punjab,Vehari District,7,6.999999999999999,0,Loam
+Sindh,Badin District,4,4.0,0,Clay Loam
+Sindh,Dadu District,9,9.00000000000001,0,Sandy Loam
+Sindh,Ghotki District,7,7.000000000000014,0,Loam
+Sindh,Jacobabad District,4,4.0,0,Clay Loam
+Sindh,Khairpur District,9,9.000000000000004,0,Sandy Loam
+Sindh,Malir District,9,8.999999999999996,0,Sandy Loam
+Sindh,Naushahro Feroze District,7,7.000000000000001,0,Loam
+Sindh,Nawabshah District,7,6.999999999999997,0,Loam
+Sindh,Sanghar District,7,6.960423989905145,0,Loam
+Sindh,Shikarpur District,4,4.0,0,Clay Loam
+Sindh,Tharparkar District,6,6.008356993609949,0,Sandy Clay Loam
+Sindh,Thatta District,4,4.0,0,Clay Loam
+Sindh,Umer Kot District,6,6.000000000000002,0,Sandy Clay Loam
+Balochistan,Awaran District,9,9.000000000000005,0,Sandy Loam
+Balochistan,Chagai District,12,11.99999999999999,0,Sand
+Balochistan,Gwadar District,11,10.999999999999996,0,Loamy Sand
+Balochistan,Kech District,12,11.999999999999998,0,Sand
+Balochistan,Kharan District,12,12.000000000000018,0,Sand
+Balochistan,Killa Abdullah District,9,9.000000000000005,0,Sandy Loam
+Balochistan,Panjgur District,12,11.999999999999991,0,Sand
+Balochistan,Quetta District,9,8.999999999999995,0,Sandy Loam
+Sindh,Karachi Central District,6,5.999999999999999,0,Sandy Clay Loam
+Sindh,Karachi East District,6,6.0,0,Sandy Clay Loam
+Sindh,Karachi South District,6,6.0,0,Sandy Clay Loam
+Sindh,Karachi West District,9,9.0,0,Sandy Loam

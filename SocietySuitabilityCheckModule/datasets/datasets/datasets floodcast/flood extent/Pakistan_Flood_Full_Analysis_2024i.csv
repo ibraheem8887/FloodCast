@@ -1,0 +1,119 @@
+Province,District,Flood_Area_km2,Flood_Percent,Flood_Occurred,Year
+Balochistan,Nasirabad District,122.23021286431155,3.78557576477062,1,2024
+Balochistan,Sibi District,0.0,0.0,0,2024
+Balochistan,Zhob District,2.107246933593752,0.014408447158247708,1,2024
+North-West Frontier,Bannu District,0.0,0.0,0,2024
+North-West Frontier,D. I. Khan District,35.4869521599724,0.4870778931831062,1,2024
+North-West Frontier,Mardan District,0.0,0.0,0,2024
+North-West Frontier,Peshawar District,0.0,0.0,0,2024
+Sindh,Hyderabad District,85.81297313128064,1.5396464154235128,1,2024
+Sindh,Larkana District,265.6910763401375,3.5732904807097907,1,2024
+Sindh,Mirpur Khas District,6.640615897460936,0.22314489656079686,1,2024
+Sindh,Sukkur District,107.96140353779839,2.0743128924662297,1,2024
+Balochistan,Barkhan District,0.0173177421875,4.807232054716618E-4,0,2024
+Balochistan,Bolan District,6.879445108398437,0.07943609273581953,1,2024
+Balochistan,Dera Bugti District,0.44182300515854783,0.004249421464900901,1,2024
+Balochistan,Jaffarabad District,294.39791803267127,11.578740814407663,1,2024
+Balochistan,Jhal Magsi District,127.36513679421732,3.2860136251265626,1,2024
+Balochistan,Kalat District,0.0174238974609375,1.2738693152244894E-4,0,2024
+Balochistan,Khuzdar District,0.0087937998046875,2.8505993410215117E-5,0,2024
+Balochistan,Killa Saifullah District,0.0,0.0,0,2024
+Balochistan,Kohlu District,0.0,0.0,0,2024
+Balochistan,Lasbela District,0.25185937109375,0.00168397336641388,1,2024
+Balochistan,Loralai District,0.0,0.0,0,2024
+Balochistan,Mastung District,0.017280937500000003,3.107025582504914E-4,0,2024
+Balochistan,Musakhel District,0.0,0.0,0,2024
+Balochistan,Pishin District,0.0,0.0,0,2024
+Balochistan,Ziarat District,0.0,0.0,0,2024
+Federally Administered Tribal Areas,Bajaur Agency,0.0,0.0,0,2024
+Federally Administered Tribal Areas,Khyber Agency,0.0,0.0,0,2024
+Federally Administered Tribal Areas,Kurram Agency,0.0,0.0,0,2024
+Federally Administered Tribal Areas,Mohmand Agency,0.0,0.0,0,2024
+Federally Administered Tribal Areas,North Waziristan Agency,0.0,0.0,0,2024
+Federally Administered Tribal Areas,Orakzai Agency,0.0,0.0,0,2024
+Federally Administered Tribal Areas,South Waziristan Agency,0.28733558496093753,0.004597364901362097,1,2024
+Federally Administered Tribal Areas,T.A.Adj.Lakki Marwat District,0.4346722597656252,0.1523822219306157,1,2024
+Federally Administered Tribal Areas,Tribal Area Adj Bannu District,0.0,0.0,0,2024
+Federally Administered Tribal Areas,Tribal Area Adj D.I.Khan Distt,0.0,0.0,0,2024
+Federally Administered Tribal Areas,Tribal Area Adj Kohat District,0.0,0.0,0,2024
+Federally Administered Tribal Areas,Tribal Area Adj Peshawar Distt,0.0,0.0,0,2024
+Federally Administered Tribal Areas,Tribal Area Adj Tank Distt,0.0,0.0,0,2024
+North-West Frontier,Abbottabad District,0.0,0.0,0,2024
+North-West Frontier,Batagram District,0.01637227734375,0.001216010371571491,0,2024
+North-West Frontier,Buner District,0.0,0.0,0,2024
+North-West Frontier,Charsadda District,0.2065037392578125,0.021114042712933004,1,2024
+North-West Frontier,Chitral District,0.8470871459960937,0.005780205884320804,1,2024
+North-West Frontier,Hangu District,0.0,0.0,0,2024
+North-West Frontier,Haripur District,33.209956941762584,1.7270430006856001,1,2024
+North-West Frontier,Karak District,0.0,0.0,0,2024
+North-West Frontier,Kohat District,0.5332095356924019,0.01786144893010512,1,2024
+North-West Frontier,Kohistan District,1.2142494411285998,0.01616757908584191,1,2024
+North-West Frontier,Lakki Marwat District,0.2351762744140625,0.007329940243124735,1,2024
+North-West Frontier,Lower Dir District,0.0,0.0,0,2024
+North-West Frontier,Malakand Protected Area,0.0,0.0,0,2024
+North-West Frontier,Mansehra District,2.7043653218137265,0.05847616231908286,1,2024
+North-West Frontier,Nowshera District,0.8825320843864886,0.051025345821789275,1,2024
+North-West Frontier,Shangla District,0.21351443855698526,0.01544524775297893,1,2024
+North-West Frontier,Swabi District,16.68496371160003,1.1276959671513842,1,2024
+North-West Frontier,Swat District,1.0711051992187501,0.019949617547439485,1,2024
+North-West Frontier,Tank District,7.979440230453433,0.4788983493151416,1,2024
+North-West Frontier,Upper Dir District,0.3976700346679688,0.01067623562800035,1,2024
+Punjab,Attock District,10.445143656835949,0.15342621407720883,1,2024
+Punjab,Bahawalnagar District,0.23388889355468745,0.0027236101903724465,1,2024
+Punjab,Bahawalpur District,3.6537388370481,0.01522354999777022,1,2024
+Punjab,Bhakkar District,7.059984528737736,0.08214030334449594,1,2024
+Punjab,Chakwal District,0.0,0.0,0,2024
+Punjab,Dera Ghazi Khan District,38.91848853185127,0.32966199573492116,1,2024
+Punjab,Faisalabad District,0.44483643530177697,0.0074728628405958215,1,2024
+Punjab,Gujranwala District,1.2922810211167282,0.03567864773780159,1,2024
+Punjab,Gujrat District,0.1933854345703125,0.006102736757720362,1,2024
+Punjab,Hafizabad District,0.962293568359375,0.042224304429424556,1,2024
+Punjab,Jhang District,5.139570699988511,0.05739314018519648,1,2024
+Punjab,Jhelum District,3.600486256889558,0.09951383067125699,1,2024
+Punjab,Kasur District,0.034140857421875004,8.552700887491368E-4,0,2024
+Punjab,Khanewal District,0.8400450905445773,0.019265188422767532,1,2024
+Punjab,Khushab District,1.253842291992187,0.01898615959246967,1,2024
+Punjab,Lahore District,0.6605720600566788,0.03819502875972688,1,2024
+Punjab,Layyah District,15.68565342100183,0.24685269831379422,1,2024
+Punjab,Lodhran District,0.0,0.0,0,2024
+Punjab,Mandi Bahauddin District,0.5304487177734376,0.019236100702940864,1,2024
+Punjab,Mianwali District,56.716528950804204,0.9461181229177601,1,2024
+Punjab,Multan District,11.407519206441485,0.31233493218652575,1,2024
+Punjab,Muzaffargarh District,76.22014752157608,0.9902959988751989,1,2024
+Punjab,Narowal District,0.025359310546875,0.001065315796339635,0,2024
+Punjab,Okara District,0.24904458398437498,0.005606585171304154,1,2024
+Punjab,Pakpattan District,0.12923423437500003,0.004476126229994275,1,2024
+Punjab,Rahim Yar Khan District,54.081690950237444,0.4226922487847698,1,2024
+Punjab,Rajanpur District,149.68217357768108,1.2118898704660284,1,2024
+Punjab,Rawalpindi District,4.415853590318628,0.08448411552231837,1,2024
+Punjab,Sahiwal District,0.01728532458639706,5.348491979294391E-4,0,2024
+Punjab,Sargodha District,0.6067891768727023,0.010506351303351232,1,2024
+Punjab,Sheikhupura District,3.5669883071499706,0.061214735882126885,1,2024
+Punjab,Sialkot District,0.3369088759765625,0.010982212061584314,1,2024
+Punjab,Toba Tek Singh District,0.5399806865234374,0.017506443676575317,1,2024
+Punjab,Vehari District,3.474836651367187,0.07715415468144772,1,2024
+Sindh,Badin District,26.904870928075223,0.40742779632304255,1,2024
+Sindh,Dadu District,545.229561206184,2.8820820562565257,1,2024
+Sindh,Ghotki District,32.65302722420728,0.5092195516120884,1,2024
+Sindh,Jacobabad District,277.78035191984554,5.064814514900286,1,2024
+Sindh,Khairpur District,45.04105922841984,0.2828615274405738,1,2024
+Sindh,Malir District,0.0,0.0,0,2024
+Sindh,Naushahro Feroze District,111.01418238663857,3.6473212635838888,1,2024
+Sindh,Nawabshah District,100.39234263432903,2.2289657762430646,1,2024
+Sindh,Sanghar District,1.8429653501876535,0.017116438610070735,1,2024
+Sindh,Shikarpur District,50.747194091421505,1.975196113021752,1,2024
+Sindh,Tharparkar District,29.701166098771196,0.15136916708414563,1,2024
+Sindh,Thatta District,27.146234126397804,0.24982334352401267,1,2024
+Sindh,Umer Kot District,13.372296760045163,0.243054445564887,1,2024
+Balochistan,Awaran District,0.053475640625,2.136956874691965E-4,0,2024
+Balochistan,Chagai District,197.0237397011711,0.3959044674924437,1,2024
+Balochistan,Gwadar District,0.036041763671875,2.9353904926834895E-4,0,2024
+Balochistan,Kech District,0.0,0.0,0,2024
+Balochistan,Kharan District,0.2807793564453125,5.875685399154045E-4,1,2024
+Balochistan,Killa Abdullah District,0.0,0.0,0,2024
+Balochistan,Panjgur District,0.0713735576171875,4.1522633527711145E-4,0,2024
+Balochistan,Quetta District,0.0,0.0,0,2024
+Sindh,Karachi Central District,0.0,0.0,0,2024
+Sindh,Karachi East District,0.0,0.0,0,2024
+Sindh,Karachi South District,0.0,0.0,0,2024
+Sindh,Karachi West District,0.0,0.0,0,2024
